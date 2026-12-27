@@ -1,0 +1,8 @@
+-----PYRAMIDS-------
+- Increasing triangle
+- Decreasing triangle
+- Right-aligned triangle
+- Pyramid
+- Inverted pyramid
+- Diamond pattern
+- Nested loop control
